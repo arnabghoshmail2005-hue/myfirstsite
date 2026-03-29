@@ -1,0 +1,39 @@
+.register-box {
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 200px;
+    margin: 0;
+    padding: 10px;
+    text-align: left;
+    float: left;
+    }
+.name {
+    margin-bottom: 20px;
+    }
+    .email {
+    margin-bottom: 20px;
+    }
+    .age {
+    margin-bottom: 20px;
+    }
+    .birthday {
+    margin-bottom: 20px;   
+    }
+    .gender {
+    margin-bottom: 20px;
+    }
+    .about {    margin-bottom: 20px;
+    }
+    .phone {    margin-bottom: 50px;
+    }
+.interests {
+    margin-bottom: 20px;
+    }
+    .confirmation {width: 200px;
+        height: 300px;
+        border: 1px solid red;
+        display: flex;
+        line-height: 2;
+    }
+
+    
